@@ -5,7 +5,7 @@ In this model the **electrons** orbit the **nucleus** of an atom at fixed distan
 As an **electron** gets closer to the **nucleus**, the **electron** loses energy - so the **energy levels** closer to the nucleus have <b>more negative</b> energy values.
 
 <center><b>Two representations of some of the energy levels in a hydrogen atom.</b></center>
-![](https://cdn.hackclub.com/01a211aa-2596-7ab0-8e39-898d77b0a3ab/Pasted%20image%2020261123100547.png)
+<img src="https://cdn.hackclub.com/01a211aa-2596-7ab0-8e39-898d77b0a3ab/Pasted%20image%2020261123100547.png" alt="Two representations of energy levels in a hydrogen atom">
 
 In this representation of an atom, the energy levels are shown by horizontal lines.
 This is because it is the easier of the two representations to draw, it is the one most commonly used in test and exam questions.
